@@ -9,6 +9,7 @@ export type Page =
   | "adjustments"
   | "staff"
   | "factoryDisplay"
+  | "pccFrance"
 
 let currentPage: Page = "dashboard"
 

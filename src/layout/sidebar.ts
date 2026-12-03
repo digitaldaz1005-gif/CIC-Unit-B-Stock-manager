@@ -3,6 +3,7 @@ import { navigate, current } from "../router"
 const pages: [string, string, string][] = [
   ["dashboard", "Dashboard", "📊"],
   ["stock", "Stock", "📦"],
+  ["pccFrance", "PCC France", "🇫🇷"],
   ["goodsIn", "Goods In", "📥"],
   ["shipping", "Shipping", "🚚"],
   ["rejects", "Rejects", "❌"],

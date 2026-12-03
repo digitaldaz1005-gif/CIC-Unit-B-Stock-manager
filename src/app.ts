@@ -10,6 +10,7 @@ import { renderImportSchedule } from "./pages/importSchedule"
 import { renderAdjustments } from "./pages/adjustments"
 import { renderStaff } from "./pages/staff"
 import { renderFactoryDisplay } from "./pages/factoryDisplay"
+import { renderPccFrance } from "./pages/pccFrance"
 
 import { state } from "./services/state"
 import { setRender } from "./services/refresh"
@@ -65,6 +66,9 @@ function render() {
       break
     case "factoryDisplay":
       app.replaceChildren(renderFactoryDisplay())
+      break
+    case "pccFrance":
+      app.replaceChildren(renderPccFrance())
       break
   }
 }
